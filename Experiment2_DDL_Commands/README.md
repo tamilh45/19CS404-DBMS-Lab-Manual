@@ -332,6 +332,7 @@ INSERT INTO Customers(ID,NAME,AGE,ADDRESS,SALARY) VALUES(3,'Kaushik',23,'Kota',2
 <img width="1013" height="227" alt="image" src="https://github.com/user-attachments/assets/ace9e0b3-b6c4-4129-8ea8-e4a010ea0047" />
 
 
+<img width="1837" height="903" alt="image" src="https://github.com/user-attachments/assets/9cf5b9b6-95ae-4017-b100-222e02ca8fdc" />
 
 ## RESULT
 Thus, the SQL queries to implement different types of constraints and DDL commands have been executed successfully.
